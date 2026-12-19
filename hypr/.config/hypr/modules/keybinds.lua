@@ -24,8 +24,8 @@ hl.bind(shiftMod .. "S", hl.dsp.exec_cmd("hyprshot -z -m region --clipboard-only
 -- Window
 hl.bind(mainMod .. "Y", hl.dsp.exec_cmd("hyprctl dispatch togglefloating && hyprctl dispatch centerwindow"))
 hl.bind(mainMod .. "O", hl.dsp.window.fullscreen({ mode = toggle }))
-hl.bind(mainMod .. "mouse:272", hl.dsp.window.drag(), { mouse = true, drag = true })
-hl.bind(mainMod .. "mouse:273", hl.dsp.window.float(), { mouse = true, click = true })
+-- hl.bind(mainMod .. "mouse:272", hl.dsp.window.drag(), { mouse = true, drag = true })
+-- hl.bind(mainMod .. "mouse:273", hl.dsp.window.float(), { mouse = true, click = true })
 
 hl.bind(mainMod .. "h", hl.dsp.focus({ direction = "l" }))
 hl.bind(mainMod .. "j", hl.dsp.focus({ direction = "d" }))

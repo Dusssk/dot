@@ -3,35 +3,35 @@
 " -----------------------------------------------------------------------------
 
 " Colors
-set default-bg              "#090f10"
-set default-fg              "#090f10"
-set statusbar-bg            "#00363b"
-set statusbar-fg            "#81d3dd"
+set default-bg              "#0e0e13"
+set default-fg              "#0e0e13"
+set statusbar-bg            "#2c2960"
+set statusbar-fg            "#c4c0ff"
 
-set inputbar-bg             "#00363b"
-set inputbar-fg             "#81d3dd"
+set inputbar-bg             "#2c2960"
+set inputbar-fg             "#c4c0ff"
 
 set notification-error-bg   "#690005"
 set notification-error-fg   "#ffb4ab"
 
-set notification-warning-bg "#9df0fa"
+set notification-warning-bg "#e3dfff"
 set notification-warning-fg "#93000a"
 
-set highlight-color         "#9df0fa"
-set highlight-active-color  "#81d3dd"
+set highlight-color         "#e3dfff"
+set highlight-active-color  "#c4c0ff"
 
-set completion-highlight-fg "#00363b"
-set completion-highlight-bg "#81d3dd"
+set completion-highlight-fg "#2c2960"
+set completion-highlight-bg "#c4c0ff"
 
-set completion-bg           "#00363b"
-set completion-fg           "#81d3dd"
+set completion-bg           "#2c2960"
+set completion-fg           "#c4c0ff"
 
-set notification-bg         "#00363b"
-set notification-fg         "#81d3dd"
+set notification-bg         "#0e0e13"
+set notification-fg         "#c4c0ff"
 
 set recolor                 "true"
-set recolor-lightcolor      "rgba(0, 54, 59, 1)"
-set recolor-darkcolor       "#81d3dd"
+set recolor-lightcolor      "#0e0e13"
+set recolor-darkcolor       "#c4c0ff"
 set recolor-reverse-video   "true"
 set recolor-keephue         "true"
 

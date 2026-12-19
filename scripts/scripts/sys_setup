@@ -5,7 +5,6 @@ pacman_packages=(
 "base-devel"
 "bash-language-server"
 "bat"
-"bibata-cursor-theme"
 "blueman"
 "bluez"
 "bluez-utils"
@@ -94,7 +93,6 @@ pacman_packages=(
 "valgrind"
 "virtualbox"
 "virtualbox-host-modules-arch"
-"visual-studio-code-bin"
 "w3m"
 "waybar"
 "wireplumber"
@@ -114,6 +112,8 @@ pacman_packages=(
 yay_package=(
 "goxlr-utility"
 "huiontablet"
+"bibata-cursor-theme"
+"visual-studio-code-bin"
 )
 
 directory="$HOME/yay"
