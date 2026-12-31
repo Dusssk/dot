@@ -29,6 +29,7 @@ ColorManagement/UseSystemMonitorProfile=false
 ConvertToImageColorSpaceOnImport=false
 CreateBackupFile=true
 ExportConfiguration-image/jpeg=<!DOCTYPE params>\n<params>\n <param name="baseline" type="internal">true</param>\n <param name="exif" type="internal">true</param>\n <param name="filters" type="string"><![CDATA[]]></param>\n <param name="forceSRGB" type="internal">false</param>\n <param name="iptc" type="internal">true</param>\n <param name="optimize" type="internal">true</param>\n <param name="progressive" type="internal">false</param>\n <param name="quality" type="internal">80</param>\n <param name="saveProfile" type="internal">true</param>\n <param name="smoothing" type="internal">0</param>\n <param name="storeAuthor" type="internal">false</param>\n <param name="storeMetaData" type="internal">false</param>\n <param name="subsampling" type="internal">0</param>\n <param name="transparencyFillcolor" type="color"><![CDATA[<!DOCTYPE color>\n<color>\n <RGB b="1" g="1" r="1" space="sRGB-elle-V2-g10.icc"/>\n</color>\n]]></param>\n <param name="xmp" type="internal">true</param>\n</params>\n
+ExportConfiguration-image/png=<!DOCTYPE params>\n<params>\n <param name="alpha" type="internal">true</param>\n <param name="compression" type="internal">3</param>\n <param name="downsample" type="internal">false</param>\n <param name="forceSRGB" type="internal">true</param>\n <param name="indexed" type="internal">false</param>\n <param name="interlaced" type="internal">false</param>\n <param name="saveAsHDR" type="internal">false</param>\n <param name="saveSRGBProfile" type="internal">false</param>\n <param name="storeAuthor" type="internal">false</param>\n <param name="storeMetaData" type="internal">false</param>\n <param name="transparencyFillcolor" type="color"><![CDATA[<!DOCTYPE color>\n<color>\n <RGB b="1" g="1" r="1" space="sRGB-elle-V2-g10.icc"/>\n</color>\n]]></param>\n</params>\n
 ExrDefaultColorProfile=sRGB-elle-V2-g10.icc
 GamutMasks.viewMode=0
 KineticScrollingEnabled=true
@@ -292,7 +293,7 @@ zoomSteps=2
 [File Dialogs]
 DontUseNativeFileDialog=true
 OpenDocument=/mnt/sda2/wall
-SaveAs=/mnt/sda2/wall
+SaveAs=/mnt/sda2/school/math
 
 [GradientChooser]
 global/itemSize=medium
@@ -313,6 +314,17 @@ growCenter=false
 [KisToolTransform]
 forceLodMode=true
 useOverlayPreviewStyle=false
+
+[KritaShape/KisToolKnife]
+automatic_diagonal_type=thin
+automatic_gutter_angle=2
+automatic_horizontal_type=thick
+automatic_vertical_type=thin
+current_gutter_width_type=thick
+gutter_unit_symbol=px
+special_gutter_width=70
+thick_gutter_width=40
+thin_gutter_width=15
 
 [KritaShape/KisToolMultiBrush]
 handsCount=4
@@ -457,7 +469,7 @@ yPosition=0
 [MainWindow][DockWidget OverviewDocker]
 DockArea=2
 Locked=false
-height=102
+height=105
 width=100
 xPosition=0
 yPosition=0
@@ -617,7 +629,10 @@ File2[$e]=/mnt/sda2/math/PRECALCULUS/2026/6JUNE/09-06-2026.kra
 File20[$e]=/mnt/sda2/wall/åzeta_thighjob.jpg
 File21[$e]=/mnt/sda2/wall/åbaerys.jpg
 File22[$e]=/mnt/sda2/wall/ålui_laying.jpg
-File23[$e]=/mnt/sda2/wall/åhips.jpg
+File23[$e]=/mnt/sda2/school/math/exponents.kra
+File24[$e]=/mnt/sda2/school/math/exponents1.kra
+File25[$e]=/mnt/sda2/school/math/exponents2.kra
+File26[$e]=/mnt/sda2/school/math/exponents3.kra
 File3[$e]=/mnt/sda2/math/PRECALCULUS/2026/6JUNE/10-06-2026.kra
 File4[$e]=/mnt/sda2/math/PRECALCULUS/2026/6JUNE/11-06-2026.kra
 File5[$e]=/mnt/sda2/math/PRECALCULUS/2026/6JUNE/12-06-2026.kra
@@ -640,7 +655,10 @@ Name2=09-06-2026.kra
 Name20=åzeta_thighjob.jpg
 Name21=åbaerys.jpg
 Name22=ålui_laying.jpg
-Name23=åhips.jpg
+Name23=exponents.kra
+Name24=exponents1.kra
+Name25=exponents2.kra
+Name26=exponents3.kra
 Name3=10-06-2026.kra
 Name4=11-06-2026.kra
 Name5=12-06-2026.kra

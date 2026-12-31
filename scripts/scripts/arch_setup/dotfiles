@@ -1,0 +1,24 @@
+#!/bin/bash
+
+dot_directory="$HOME/dot"
+
+if [[ ! -d $dot_directory ]]; then
+    git clone https://github.com/dusssk/dot.git
+    echo "Dot files cloned"
+fi
+
+cd $dot_directory
+
+stow_list=()
+
+for dot in *; do
+    stow_list+=("$dot")
+done
+
+command="stow ${stow_list[@]} --adopt"
+eval $comman
+
+git restore
+
+
+

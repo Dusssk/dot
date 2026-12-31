@@ -1,0 +1,13 @@
+setup/
+  install.sh          # entry point, sources stages
+  lib/
+    log.sh            # logging + die/confirm helpers
+    pkg.sh            # pacman wrapper (install, check)
+  stages/
+    00-preflight.sh   # root check, arch check, network check
+    01-base.sh        # base packages, timezone, locale, hostname
+    02-bootloader.sh  # grub/systemd-boot + mkinitcpio
+    03-users.sh       # user, groups, sudoers
+    04-desktop.sh     # WM/DE, fonts, display manager
+    05-dotfiles.sh    # clone + stow/symlink
+    06-services.sh    # enable systemd units

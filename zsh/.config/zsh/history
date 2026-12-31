@@ -1,0 +1,94 @@
+: 1797718590:0;sudo mount /dev/sda2 /mnt/sda2 
+: 1797727845:0;mv Downloads/AI-Game-Overlay\ test\ 5.exe /mnt/sda2/programming/AI-Game-Overlay
+: 1797862830:0;sudo mount /dev/sda2 /mnt/sda2
+: 1797872034:0;nvim /mnt/sda2/vidoe/Valorant
+: 1797942277:0;sudo mount /dev/sda2 /mnt/sda2 
+: 1798046849:0;sudo mount /dev/sda2 /mnt/sda2
+: 1798132446:0;sudo mount /dev/sda2 /mnt/sda2 
+: 1798133356:0;nvim /mnt/sda2/vidoe/Counter-strike\ 2
+: 1798133522:0;sudo nvim /etc/pacman.conf
+: 1798133573:0;sudo pacman -Syu
+: 1798133751:0;sudo pacman -Sl multilib
+: 1798133775:0;sudo pacman -Sl 
+: 1798133793:0;sudo pacman -Sl | grep "lib" 
+: 1798133797:0;sudo pacman -Sl | grep "multi" 
+: 1798133859:0;sudo nvim /etc/pacman.conf
+: 1798133884:0;sudo pacman -Sl multilib
+: 1798133888:0;sudo pacman -Sy multilib
+: 1798133891:0;sudo pacman -Sl multilib
+: 1798133904:0;sudo pacman -S steam
+: 1798134020:0;scripts/cleanup
+: 1798135042:0;nvim /mnt/sda2/
+: 1798135065:0;sudo nvim /mnt/sda2/
+: 1798135239:0;scripts/cleanup
+: 1798135390:0;mount | grep /mnt/sda2
+: 1798135431:0;sudo nvim  /etc/fstab
+: 1798135524:0;lsblk -f /dev/sda2
+: 1798135606:0;sudo nvim  /etc/fstab
+: 1798135634:0;pid | grep "clip"
+: 1798135642:0;pid
+: 1798135738:0;sudo mount -a
+: 1798135743:0;sudo nvim  /etc/fstab
+: 1798135779:0;sudo mount -a
+: 1798319579:0;nmcli
+: 1798319621:0;sudo pacman -Syu --noconfirm 
+: 1798319642:0;nmcli 
+: 1798319650:0;man nmcli
+: 1798319738:0;nmcli device wifi
+: 1798319763:0;nmcli device wifi connect A3_gRi9GQcJwrTQ
+: 1798319783:0;nmcli device wifi connect A3_gRi9GQcJwrTQ --ask
+: 1798319821:0;sudo nvim /mnt/sda2/New\ Text\ Document.txt
+: 1798319998:0;nmcli device wifi connect A3_gRi9GQcJwrTQ passwd
+: 1798320001:0;nmcli device wifi connect A3_gRi9GQcJwrTQ password
+: 1798320005:0;nmcli device wifi connect A3_gRi9GQcJwrTQ password A3_gRi9GQcJwrTQ
+: 1798320026:0;nmcli device wifi connect A3_gRi9GQcJwrTQ password x94YkfxnX4qsa
+: 1798320037:0;sudo pacman -Syu --noconfirm
+: 1798320250:0;scripts/cleanup 
+: 1798490024:0;journalctl
+: 1798490193:0;scripts/cleanup
+: 1798561383:0;nmcli devices wifi
+: 1798561387:0;nmcli device wifi
+: 1798565129:0;nvim /mnt/sda2/vidoe/Valorant
+: 1798566585:0;cd dot 
+: 1798566598:0;ls -l
+: 1798566610:0;stow krita 
+: 1798566621:0;stow krita --adopt 
+: 1798566627:0;git restore 
+: 1798566630:0;git restore .
+: 1798568376:0;nvim /mnt/sda2/school/math
+: 1798570110:0;scripts/cleanup
+: 1798570120:0;ncdu 
+: 1798672123:0;tmux 
+: 1798672131:0;nvim tmux.conf
+: 1798672321:0;nvim /mnt/sda2/programming
+: 1798674560:0;nvim scripts
+: 1798675558:0;cd /mnt/sda2/programming
+: 1798675562:0;ls -l
+: 1798675600:0;uv init arch_setup
+: 1798675603:0;ls -l
+: 1798675608:0;cd arch_setup
+: 1798675610:0;ls -l
+: 1798675615:0;nvim .
+: 1798676003:0;nvim scripts
+: 1798676043:0;chmod -x scripts/arch_setup/install
+: 1798676055:0;nvim scripts
+: 1798676458:0;nvim /etc/fstab
+: 1798676527:0;nvim tmux.conf
+: 1798676624:0;tmux
+: 1798676645:0;nvim scripts/arch_setup
+: 1798677306:0;nvim scripts/arch_setup/packages
+: 1798677409:0;./scripts/arch_setup/dotfiles
+: 1798677458:0;chmod +x scripts/arch_setup/dotfiles
+: 1798677463:0;chmod +x scripts/arch_setup/install
+: 1798677467:0;chmod +x scripts/arch_setup/packages
+: 1798677472:0;chmod +x scripts/arch_setup/drives
+: 1798677491:0;./scripts/arch_setup/dotfiles
+: 1798677892:0;ls -l
+: 1798677901:0;cat test.txt
+: 1798677913:0;rm test.txt
+: 1798677915:0;ls -l
+: 1798678045:0;./scripts/arch_setup/dotfiles
+: 1798678065:0;ls -l
+: 1798678073:0;nvim test
+: 1798678111:0;./scripts/arch_setup/dotfiles
+: 1798679486:0;cd dot
