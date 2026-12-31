@@ -1,0 +1,33 @@
+#!/bin/bash
+
+moved_script_dir="$HOME/.local/bin"
+script_dir="$HOME/scripts"
+
+grep -qxF "export PATH=\"$moved_script_dir:\$PATH\"" "$HOME/.zshrc" || \
+    echo "export PATH=\"$moved_script_dir:\$PATH\"" >> "$HOME/.zshrc"
+
+if [[ ! -d $script_dir ]]; then
+    mkdir -p $script_dir
+fi
+
+scripts=()
+
+exec zsh
+
+cd $script_dir
+
+for script in *; do
+    if [[ ! -f $script ]]; then
+        continue
+    fi
+
+    if [[ -f $moved_script_dir/$script ]]; then
+        rm $moved_script_dir/$script
+    fi
+
+    if ! ln -s "$script_dir/$script" "$moved_script_dir/$script"; then
+        echo "Error symlinking scripts"
+        exit 1
+    fi
+done
+

@@ -1,9 +1,10 @@
 #!/bin/bash
 
 dot_directory="$HOME/dot"
+github_link="https://github.com/dusssk/dot.git"
 
 if [[ ! -d $dot_directory ]]; then
-    git clone https://github.com/dusssk/dot.git
+    git clone $github_link
     echo "Dot files cloned"
 fi
 
