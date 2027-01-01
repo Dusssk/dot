@@ -10,8 +10,6 @@ if [[ ! -d $script_dir ]]; then
     mkdir -p $script_dir
 fi
 
-scripts=()
-
 exec zsh
 
 cd $script_dir
@@ -26,7 +24,7 @@ for script in *; do
     fi
 
     if ! ln -s "$script_dir/$script" "$moved_script_dir/$script"; then
-        echo "Error symlinking scripts"
+        echo "Error symlinking $script"
         exit 1
     fi
 done

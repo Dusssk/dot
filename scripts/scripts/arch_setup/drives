@@ -1,3 +1,32 @@
 #!/bin/bash
 
+mapfile -t drives < <(lsblk -b -r  -o name,type,size,uuid,fstype,mountpoint)
 
+for drive in "${drives[@]}"; do
+    read -r name type capacity uuid fstype mount <<< "$drive"
+    # echo $name $capacity $type $fstype $mount
+
+    [[ "$type" = "part" ]] || continue
+    [[ -n "$fstype" ]] || continue
+    [[ -n "$uuid" ]] || continue
+    [[ -n "$capacity" ]] || continue
+    [[ "$capacity" -gt 10000000000 ]] || continue
+    [[ -z "$mount" ]] || continue
+
+    # sudo mkdir -p "/mnt/$name"
+    # sudo mount "UUID=$uuid" "/mnt/$name"
+
+    case "$fstype" in
+        vfat|exfat|ntfs)
+            opts="uid=1000,gid=1000,umask=022,user,exec,nofail" ;;
+        *)
+            opts="defaults,nofail" ;;
+    esac
+
+    grep -q "UUID=$uuid " /etc/fstab && continue
+
+
+    echo -e "# /dev/$name\nUUID=$uuid /mnt/$name $fstype $opts\n"
+    # echo $name $type $capacity $uuid $fstype $mount
+done
+# echo ${drives[@]}
