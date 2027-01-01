@@ -44,3 +44,4 @@ fi
 source /usr/share/fzf/key-bindings.zsh
 source /usr/share/fzf/completion.zsh
 
+export PATH="/home/dusk/.local/bin:$PATH"
